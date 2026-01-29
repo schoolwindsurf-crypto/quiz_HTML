@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Викторина по HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Викторина по HTML</h1>
+        <div id="quiz">
+            <div id="question-container">
+                <h2 id="question">Вопрос</h2>
+                <div id="answer-buttons" class="btn-grid">
+                    <!-- Кнопки с вариантами ответов будут добавлены через JavaScript -->
+                </div>
+            </div>
+            <div class="controls">
+                <button id="start-btn" class="start-btn btn">Начать викторину</button>
+                <button id="next-btn" class="next-btn btn hide">Следующий вопрос</button>
+            </div>
+        </div>
+        <div id="result" class="hide">
+            <h2>Ваш результат: <span id="score">0</span> из <span id="total">0</span></h2>
+            <button id="restart-btn" class="btn">Начать заново</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
